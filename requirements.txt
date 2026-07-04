@@ -1,0 +1,6 @@
+numpy
+gymnasium
+minigrid
+matplotlib
+seaborn
+pandas
